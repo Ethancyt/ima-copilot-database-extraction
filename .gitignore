@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+.ima-browser-profile/
+.test-browser-profile/
+ima_export/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.panda-analysis/
+.ima-desktop-profile/
+.ima-native/
